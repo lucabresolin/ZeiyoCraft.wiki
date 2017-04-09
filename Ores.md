@@ -1,0 +1,1 @@
+The mod adds 9 new ores : copper, tin, silver, ruby, sapphire, jade, onyx, nacre and amethyst
