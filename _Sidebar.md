@@ -4,5 +4,5 @@
     * Copper
     * Tin
     * Ruby
-    * Sapphire
+    * [Sapphire](https://github.com/Heinair/ZeiyoCraft/wiki/Sapphire)
     * Jade
